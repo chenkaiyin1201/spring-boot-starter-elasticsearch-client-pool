@@ -1,3 +1,5 @@
+
+
 # spring-boot-starter-elasticsearch-client-pool
 基于restHighLevelClient对象池的starter组件，能够快速接入restHighLevelClient客户端，且提供池化，支持springboot相关项目
 
@@ -26,7 +28,7 @@ restHighLevelClient
 |elasticsearch.cluster-name|客户端名称||elasticsearch|
 |elasticsearch.cluster-host|客户端地址||127.0.0.1|
 |elasticsearch.cluster-port|客户端端口||9200|
-|elasticsearch.connect-time-out|连接时间||5000|
+|elasticsearch.connect-time-out|连接时间||50000|
 |elasticsearch.socket-time-out|等待数据时间||5000|
 |elasticsearch.connection-request-time-out|获取连接时间||5000|
 |elasticsearch.pool.max-idle|最大空闲资源数||-1|
@@ -64,5 +66,3 @@ public class ElasticSearchUtils {
 该项目如有帮助可以支付宝请作者喝咖啡
 
 ![khu-alipay](https://s2.ax1x.com/2020/03/04/35JBK1.png)
-
-
